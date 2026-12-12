@@ -8,9 +8,9 @@ const russo = Russo_One({ weight: '400', subsets: ['latin', 'cyrillic'], variabl
 const oswald = Oswald({ subsets: ['latin'], variable: '--font-display' });
 
 const siteUrl = 'https://vandals.barbershop';
-const defaultTitle = 'Vandals Barbershop — Warszawa (Mokotów)';
+const defaultTitle = 'Vandals Barbershop — Warszawa (Ursus)';
 const defaultDescription =
-  'Męskie strzyżenia, brody i golenie. Rezerwacja online — Booksy. Mokotów, Warszawa.';
+  'Męskie strzyżenia, brody i golenie. Rezerwacja online — Booksy. Ursus, Warszawa.';
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     'barber',
     'barbershop',
     'strzyżenie Warszawa',
-    'Mokotów barber',
+    'Ursus barber',
     'broda',
     'fade',
     'golenie brzytwą',
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
         url: '/hero-vandal.JPG',
         width: 1200,
         height: 630,
-        alt: 'Wnętrze Vandals Barbershop w Warszawie (Mokotów)',
+        alt: 'Wnętrze Vandals Barbershop',
       },
     ],
   },
@@ -72,9 +72,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     telephone: '+48 571 848 348',
     address: {
       '@type': 'PostalAddress',
-      streetAddress: 'JRR Tolkiena 1/4',
+      streetAddress: 'Skoroszewska 1/H7',
       addressLocality: 'Warszawa',
-      postalCode: '02-676',
+      postalCode: '02-495',
       addressCountry: 'PL',
     },
     sameAs: ['https://instagram.com/vndls_barbershop'],
